@@ -1,1 +1,5 @@
 "# Implemented Features" 
+"## D2.4 - Sell Gold screen (convert gold to BDT)" 
+"Create an interface for selling gold screen." 
+"**Status: Implemented**" 
+"" 
